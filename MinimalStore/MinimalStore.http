@@ -1,0 +1,6 @@
+@MinimalStore_HostAddress = http://localhost:5263
+
+GET {{MinimalStore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

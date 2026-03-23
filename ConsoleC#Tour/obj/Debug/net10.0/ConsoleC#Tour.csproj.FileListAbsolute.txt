@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\ConsoleC#Tour\bin\Debug\net10.0\ConsoleC#Tour.exe
+C:\Users\User\source\repos\ConsoleC#Tour\bin\Debug\net10.0\ConsoleC#Tour.deps.json
+C:\Users\User\source\repos\ConsoleC#Tour\bin\Debug\net10.0\ConsoleC#Tour.runtimeconfig.json
+C:\Users\User\source\repos\ConsoleC#Tour\bin\Debug\net10.0\ConsoleC#Tour.dll
+C:\Users\User\source\repos\ConsoleC#Tour\bin\Debug\net10.0\ConsoleC#Tour.pdb
+C:\Users\User\source\repos\ConsoleC#Tour\obj\Debug\net10.0\ConsoleC#Tour.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\ConsoleC#Tour\obj\Debug\net10.0\ConsoleC#Tour.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\ConsoleC#Tour\obj\Debug\net10.0\ConsoleC#Tour.AssemblyInfo.cs
+C:\Users\User\source\repos\ConsoleC#Tour\obj\Debug\net10.0\ConsoleC#Tour.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\ConsoleC#Tour\obj\Debug\net10.0\ConsoleC#Tour.dll
+C:\Users\User\source\repos\ConsoleC#Tour\obj\Debug\net10.0\refint\ConsoleC#Tour.dll
+C:\Users\User\source\repos\ConsoleC#Tour\obj\Debug\net10.0\ConsoleC#Tour.pdb
+C:\Users\User\source\repos\ConsoleC#Tour\obj\Debug\net10.0\ConsoleC#Tour.genruntimeconfig.cache
+C:\Users\User\source\repos\ConsoleC#Tour\obj\Debug\net10.0\ref\ConsoleC#Tour.dll
