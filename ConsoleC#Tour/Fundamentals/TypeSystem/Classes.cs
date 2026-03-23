@@ -10,7 +10,7 @@
             Customer customer4 = customer3;
 
             //var p1 = new Person(); // Error! Required properties not set
-            var p2 = new Person() { FirstName = "Rodrigo", LastName = "Barboni" };
+            var p2 = new ClassPerson() { FirstName = "Rodrigo", LastName = "Barboni" };
         }
     }
 
@@ -28,7 +28,7 @@
         public Container(int capacity) => _capacity = capacity;
     }
 
-    public class Person
+    public class ClassPerson
     {
         public required string LastName { get; set; }
         public required string FirstName { get; set; }

@@ -12,3 +12,4 @@ C:\Users\User\source\repos\ConsoleC#Tour\obj\Debug\net10.0\refint\ConsoleC#Tour.
 C:\Users\User\source\repos\ConsoleC#Tour\obj\Debug\net10.0\ConsoleC#Tour.pdb
 C:\Users\User\source\repos\ConsoleC#Tour\obj\Debug\net10.0\ConsoleC#Tour.genruntimeconfig.cache
 C:\Users\User\source\repos\ConsoleC#Tour\obj\Debug\net10.0\ref\ConsoleC#Tour.dll
+C:\Users\User\source\repos\ConsoleC#Tour\obj\Debug\net10.0\ConsoleC#Tour.sourcelink.json

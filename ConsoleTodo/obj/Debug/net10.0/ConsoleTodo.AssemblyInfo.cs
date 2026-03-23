@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ConsoleTodo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f5e6cb434c7eb2b6db6e52c7a7f67e96e0f5e4b9")]
 [assembly: System.Reflection.AssemblyProductAttribute("ConsoleTodo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ConsoleTodo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

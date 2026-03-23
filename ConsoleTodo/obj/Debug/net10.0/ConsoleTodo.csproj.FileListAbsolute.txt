@@ -1,0 +1,15 @@
+C:\Users\User\source\repos\ConsoleTodo\bin\Debug\net10.0\ConsoleTodo.exe
+C:\Users\User\source\repos\ConsoleTodo\bin\Debug\net10.0\ConsoleTodo.deps.json
+C:\Users\User\source\repos\ConsoleTodo\bin\Debug\net10.0\ConsoleTodo.runtimeconfig.json
+C:\Users\User\source\repos\ConsoleTodo\bin\Debug\net10.0\ConsoleTodo.dll
+C:\Users\User\source\repos\ConsoleTodo\bin\Debug\net10.0\ConsoleTodo.pdb
+C:\Users\User\source\repos\ConsoleTodo\obj\Debug\net10.0\ConsoleTodo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\ConsoleTodo\obj\Debug\net10.0\ConsoleTodo.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\ConsoleTodo\obj\Debug\net10.0\ConsoleTodo.AssemblyInfo.cs
+C:\Users\User\source\repos\ConsoleTodo\obj\Debug\net10.0\ConsoleTodo.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\ConsoleTodo\obj\Debug\net10.0\ConsoleTodo.sourcelink.json
+C:\Users\User\source\repos\ConsoleTodo\obj\Debug\net10.0\ConsoleTodo.dll
+C:\Users\User\source\repos\ConsoleTodo\obj\Debug\net10.0\refint\ConsoleTodo.dll
+C:\Users\User\source\repos\ConsoleTodo\obj\Debug\net10.0\ConsoleTodo.pdb
+C:\Users\User\source\repos\ConsoleTodo\obj\Debug\net10.0\ConsoleTodo.genruntimeconfig.cache
+C:\Users\User\source\repos\ConsoleTodo\obj\Debug\net10.0\ref\ConsoleTodo.dll

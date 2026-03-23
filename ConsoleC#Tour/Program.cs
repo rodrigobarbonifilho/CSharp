@@ -65,6 +65,10 @@ class Program
 
         Console.WriteLine("\u001b[38;2;255;255;0m(ConsoleTour.Fundamentals.TypeSystem.Overview)\u001b[0m Fundamentos de C#.");
         FundamentalsOverview.Init();
-        Console.WriteLine(FundamentalsOverview.GetName(6));
+        Console.WriteLine(FundamentalsOverview.GetName(3));
+        Printer.Line(LINE_SIZE);
+        
+        Console.WriteLine("\u001b[38;2;255;255;0m(ConsoleTour.Fundamentals.TypeSystem.Overview)\u001b[0m Records.");
+        Records.Init();
     }
 }
